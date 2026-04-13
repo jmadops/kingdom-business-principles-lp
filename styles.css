@@ -285,6 +285,13 @@ h1, h2, h3, h4, h5, h6 {
     letter-spacing: 0.04em;
 }
 
+.hero-underline {
+    text-decoration: underline;
+    text-decoration-color: #c2a859;
+    text-decoration-thickness: 3px;
+    text-underline-offset: 6px;
+}
+
 .hero-tagline {
     display: block;
     width: fit-content;
