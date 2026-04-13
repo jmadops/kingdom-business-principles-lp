@@ -111,16 +111,23 @@ h1, h2, h3, h4, h5, h6 {
     transition: background-color 0.3s ease, transform 0.2s ease, box-shadow 0.3s ease;
 }
 
+@keyframes glow-pulse {
+    0%, 100% { box-shadow: 0 0 14px rgba(194, 168, 89, 0.35), 0 8px 24px rgba(194, 168, 89, 0.2); }
+    50%       { box-shadow: 0 0 28px rgba(194, 168, 89, 0.65), 0 8px 28px rgba(194, 168, 89, 0.35); }
+}
+
 .btn-gold {
     background-color: #c2a859;
     color: #1c1919;
-    box-shadow: 0 8px 24px rgba(194, 168, 89, 0.25);
+    box-shadow: 0 0 14px rgba(194, 168, 89, 0.35), 0 8px 24px rgba(194, 168, 89, 0.2);
+    animation: glow-pulse 2.8s ease-in-out infinite;
 }
 
 .btn-gold:hover {
     background-color: #a89148;
     transform: translateY(-2px);
-    box-shadow: 0 12px 32px rgba(194, 168, 89, 0.35);
+    box-shadow: 0 0 32px rgba(194, 168, 89, 0.7), 0 12px 32px rgba(194, 168, 89, 0.4);
+    animation: none;
 }
 
 .btn-large {
@@ -293,19 +300,18 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 .hero-tagline {
-    display: block;
-    width: fit-content;
-    margin: 12px auto 0;
+    display: inline;
     font-size: 0.6em;
     font-style: italic;
     font-weight: 700;
     text-transform: none;
     letter-spacing: 0.01em;
-    line-height: 1.4;
     color: #1c1919;
     background: #c2a859;
-    padding: 5px 18px 8px;
-    border-radius: 3px;
+    padding: 4px 10px 6px;
+    border-radius: 2px;
+    -webkit-box-decoration-break: clone;
+    box-decoration-break: clone;
 }
 
 .hero-sub {
